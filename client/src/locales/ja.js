@@ -6,6 +6,10 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
+    reports: 'レポート',
+    collapseSidebar: 'サイドバーを閉じる',
+    expandSidebar: 'サイドバーを開く',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +116,12 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '送信済み注文',
+    noSubmittedOrders: 'まだ補充注文はありません。',
+    submittedOrdersError: '送信済み注文の読み込みに失敗しました。',
+    leadTime: 'リードタイム',
+    leadTimeDays: '{count}日',
+    submittedDate: '送信日',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -188,6 +198,37 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '予算を設定し、予測需要の高い品目を補充します',
+    budget: '予算',
+    budgetLabel: '利用可能な予算',
+    recommendedTotal: '推奨合計',
+    remaining: '残額',
+    itemsRecommended: '推奨品目数',
+    recommendations: '推奨品目',
+    noRecommendations: '推奨品目を表示するには予算を増やしてください。',
+    noCandidates: '現在補充が必要な予測品目はありません。',
+    partial: '一部',
+    placeOrder: '注文する',
+    placingOrder: '注文中...',
+    orderSuccess: '注文 {orderNumber} を送信しました。予定配達日: {date}',
+    orderError: '注文に失敗しました。もう一度お試しください。',
+    viewOrders: '注文を表示',
+    days: '{count}日',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      trend: 'トレンド',
+      demandGap: '需要差',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -204,6 +245,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
